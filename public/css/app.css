@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    margin: 0;
+    padding: 0;
+}
+
+/* DASHBOARD WRAPPER */
+.dashboard-wrapper {
+    padding: 40px;
+}
+
+/* HEADINGS */
+.text-white {
+    color: white;
+}
+
+/* SEARCH */
+.search-box {
+    background: #1f2937;
+    border: none;
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.search-box::placeholder {
+    color: #9ca3af;
+}
+
+/* EVENT CARDS */
+.event-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 18px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.event-card:hover {
+    transform: translateY(-5px);
+}
+
+/* UPCOMING EVENTS */
+.upcoming-box {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 18px;
+    color: white;
+}
+
+.upcoming-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #374151;
+}
+
+/* RIGHT PANEL CARDS */
+.side-card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 18px;
+    color: white;
+}
